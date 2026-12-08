@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://weddingcar24.github.io/sitemap.xml

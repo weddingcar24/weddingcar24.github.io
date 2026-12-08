@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>웨딩 전문 이동 | 웨딩 촬영·결혼식·하객 수송</title>
+<meta name="description" content="웨딩 촬영 차량 대절, 드레스샵에서 결혼식장 이동, 결혼식 당일 집→메이크업→드레스→식장→공항까지. 스타리아 라운지 7인승 대형택시·대형밴.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#1d2a40;--bg2:#253551;--line:rgba(214,178,106,.55);--ink:#ffffff;--mute:#d6deea;--y:#d9b25a;--yt:#ebc977;--gold:linear-gradient(180deg,#f6dd96 0%,#d9ae52 55%,#b8862e 100%);--kakao:#fee500}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;word-break:keep-all;padding-bottom:76px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+section{padding:44px 0}
+section:nth-of-type(even){background:var(--bg2)}
+h2{font-size:24px;line-height:1.35;margin-bottom:8px;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);margin-bottom:20px}
+header{position:sticky;top:0;z-index:20;background:rgba(29,42,64,.96);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo b{display:block;font-size:17px;color:var(--yt)}
+.logo small{display:block;font-size:11px;color:var(--mute);line-height:1.2}
+header a.call{background:var(--gold);color:#1d2a40;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px}
+.hero img{width:100%;aspect-ratio:8/9;max-height:72vh;object-fit:cover;object-position:center 40%}
+.hero .wrap{padding-top:22px;padding-bottom:34px}
+.hero .tag{display:inline-block;border:1px solid var(--line);color:var(--yt);font-size:13px;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.hero h1{font-size:30px;line-height:1.3;margin-bottom:10px;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute)}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.keys span{background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px}
+.btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:10px;font-size:15px}
+.b-call{background:var(--gold);color:#1d2a40}
+.b-sms{background:#fff;color:#1d2a40}
+.b-kakao{background:var(--kakao);color:#191919}
+.notice{border:2px solid var(--y);border-radius:14px;padding:18px;background:rgba(217,178,90,.08)}
+.notice b{color:var(--yt);font-size:18px;display:block;margin-bottom:6px}
+.notice ul{padding-left:18px;color:var(--mute)}
+.notice li{margin:4px 0}
+.frame{border:2px solid var(--y);outline:1px solid var(--line);outline-offset:4px;border-radius:16px;padding:22px 18px;margin:6px}
+.prices{display:grid;gap:12px}
+.price{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:16px}
+.price .t{font-weight:800;font-size:18px}
+.price .won{font-size:30px;font-weight:900;color:var(--yt);margin:2px 0}
+.price .d{color:var(--mute);font-size:14px}
+.inc{margin-top:14px;color:var(--mute);font-size:14px}
+.inc li{list-style:none;margin:3px 0}
+.inc li:before{content:"✔ ";color:var(--yt)}
+.steps{display:grid;gap:10px;counter-reset:s}
+.step{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.06);border-radius:12px;padding:14px}
+.step:before{counter-increment:s;content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1d2a40;font-weight:900;display:grid;place-items:center}
+.step b{display:block}
+.step small{color:var(--mute)}
+.cars{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.car{background:rgba(255,255,255,.06);border-radius:12px;overflow:hidden}
+.car img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.car div{padding:10px 12px}
+.car b{display:block;font-size:15px}
+.car small{color:var(--mute);font-size:13px}
+form{display:grid;gap:12px}
+label{font-weight:700;font-size:15px}
+label small{color:var(--mute);font-weight:400}
+select,input,textarea{width:100%;margin-top:5px;font:inherit;font-size:16px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#1d2a40}
+.radio{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:5px}
+.radio label{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:10px;padding:10px;font-weight:600}
+.radio input{width:auto;margin:0}
+#out{background:rgba(255,255,255,.08);border-radius:10px;padding:12px;white-space:pre-line;font-size:14px;color:var(--mute)}
+.rev{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
+.rev img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rev div{padding:14px 16px}
+.rev .rt{font-weight:800;font-size:17px;color:var(--yt)}
+.rev .rm{color:var(--mute);font-size:14px;margin:4px 0 8px}
+.rev q{display:block;font-weight:700;margin:8px 0;quotes:"“" "”"}
+.rev a{color:var(--yt);font-size:14px}
+.pic{position:relative}
+.pic .lbl{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:2px 7px;border-radius:6px}
+.deco{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.deco img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.deco div.txt{padding:14px 16px}
+.who{background:rgba(255,255,255,.06);border-radius:12px;padding:16px;color:var(--mute)}
+.who b{color:var(--ink)}
+details{background:rgba(255,255,255,.06);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none}
+summary:after{content:"＋";float:right;color:var(--yt)}
+details[open] summary:after{content:"－"}
+details p{padding:0 16px 14px;color:var(--mute)}
+.contact a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;font-weight:700}
+.contact a span{color:var(--yt);font-weight:800}
+footer{padding:28px 0;color:var(--mute);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--bg);border-top:1px solid var(--line)}
+.bar a{text-align:center;text-decoration:none;font-weight:800;padding:16px 4px;font-size:15px;white-space:nowrap}
+.bar .c{background:var(--gold);color:#1d2a40}
+.bar .s{background:#fff;color:#1d2a40}
+.bar .k{background:var(--kakao);color:#191919}
+@media(min-width:760px){.hero h1{font-size:38px}.cars{grid-template-columns:repeat(4,1fr)}.prices{grid-template-columns:1fr 1fr}}
+.svc{display:grid;gap:14px}
+.svc .card{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.svc .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.svc .card div{padding:14px 16px}
+.svc .num{display:inline-block;background:var(--gold);color:#1d2a40;font-weight:900;border-radius:999px;padding:1px 10px;font-size:13px;margin-bottom:6px}
+.svc .t{font-weight:800;font-size:19px;color:var(--yt)}
+.svc ul{margin-top:8px;color:var(--mute);font-size:14px;padding-left:0}
+.svc li{list-style:none;margin:3px 0}
+.svc li:before{content:"✔ ";color:var(--yt)}
+.fee{margin-top:10px;background:rgba(217,178,90,.12);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;font-weight:700;color:var(--yt)}
+.fee small{display:block;color:var(--mute);font-weight:400}
+.route{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:14px;font-weight:700}
+.route span{background:rgba(255,255,255,.1);border-radius:8px;padding:4px 8px}
+.route i{color:var(--yt);font-style:normal}
+@media(min-width:760px){.svc{grid-template-columns:1fr 1fr}}
+</style>
+<link rel="canonical" href="https://weddingcar24.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="웨딩 전문 이동 | 웨딩 촬영·결혼식·하객 수송">
+<meta property="og:description" content="웨딩 촬영 차량 대절, 드레스샵에서 결혼식장 이동, 결혼식 당일 집→메이크업→드레스→식장→공항까지. 스타리아 라운지 7인승 대형택시·대형밴.">
+<meta property="og:url" content="https://weddingcar24.github.io/">
+<meta property="og:image" content="https://weddingcar24.github.io/img/bride_car.webp">
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="logo"><b>웨딩 전문 이동</b><small>웨딩 촬영 · 결혼식 · 하객 수송</small></div>
+  <a class="call" href="tel:01020298289">전화 상담</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <img src="img/bride_car.webp" alt="드레스를 입은 신부님이 차에 앉아 있는 모습" width="800" height="1067">
+  <div class="wrap">
+    <span class="tag">웨딩 촬영 · 결혼식 · 신혼여행 공항</span>
+    <h1>평생 한 번뿐인 날,<br>차 한 대로 편안하게</h1>
+    <p>드레스를 입고도 편하게 타고 내리실 수 있어요.<br>대형택시·대형밴 스타리아 라운지 7인승이에요.</p>
+    <div class="keys"><span>웨딩 촬영 대절</span><span>드레스샵 → 식장</span><span>예식 전체 일정</span><span>공항까지</span></div>
+    <div class="btns">
+      <a class="btn b-call" href="tel:01020298289">전화 상담</a>
+      <a class="btn b-sms" href="#ask">문자 상담</a>
+      <a class="btn b-kakao" href="https://pf.kakao.com/_RxhVeX/chat">카톡 상담</a>
+    </div>
+  </div>
+</section>
+
+<section id="svc"><div class="wrap">
+  <h2>웨딩 서비스 4가지</h2>
+  <p class="lead">필요한 것만 골라서 예약하세요.</p>
+  <div class="svc">
+    <div class="card">
+      <img src="img/shoot.webp" alt="웨딩 촬영 중인 신랑 신부" width="800" height="1067" loading="lazy">
+      <div>
+        <span class="num">1</span>
+        <div class="t">웨딩 촬영 차량 대절</div>
+        <ul>
+          <li>촬영 장소 사이를 차 한 대로 이동</li>
+          <li>촬영 중간에 차 안에서 쉬기</li>
+          <li>드레스·턱시도·소품 보관</li>
+          <li>촬영이 끝날 때까지 기사님 대기</li>
+        </ul>
+        <div class="fee">시간당 40,000원 + 거리 요금</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/dress.webp" alt="드레스를 입은 신부님이 차에 오르는 모습" width="1000" height="462" loading="lazy">
+      <div>
+        <span class="num">2</span>
+        <div class="t">드레스샵 → 결혼식장</div>
+        <div class="route"><span>드레스샵</span><i>→</i><span>결혼식장</span></div>
+        <ul>
+          <li>드레스를 입고 바로 식장까지</li>
+          <li>옆문이 넓고 실내가 높아 오르기 편해요</li>
+          <li>2열 의전석이 넉넉해 드레스도 답답하지 않아요</li>
+        </ul>
+        <div class="fee">거리 요금</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/family.webp" alt="차에 앉은 신부님과 배웅하는 가족" width="1000" height="462" loading="lazy">
+      <div>
+        <span class="num">3</span>
+        <div class="t">예식 전체 일정</div>
+        <div class="route"><span>집</span><i>→</i><span>메이크업</span><i>→</i><span>드레스</span><i>→</i><span>결혼식장</span><i>→</i><span>공항</span></div>
+        <ul>
+          <li>오전에 집 앞에서 출발</li>
+          <li>메이크업·드레스샵 들러 식장까지</li>
+          <li>예식 뒤 신혼여행 공항까지</li>
+          <li>웨딩카 장식</li>
+        </ul>
+        <div class="fee">시간당 40,000원 + 거리 요금 + 웨딩 장식</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/seoul.webp" alt="서울 결혼식장 앞에 도착한 차" width="800" height="1067" loading="lazy">
+      <div>
+        <span class="num">4</span>
+        <div class="t">하객 수송</div>
+        <ul>
+          <li>가족·하객분들 결혼식장 왕복</li>
+          <li>서울 등 먼 곳 결혼식도 가능</li>
+          <li>예식이 끝날 때까지 대기 후 귀가</li>
+        </ul>
+        <div class="fee">출발지·식장·인원 알려 주시면 상담</div>
+      </div>
+    </div>
+  </div>
+  <p class="lead" style="margin:14px 0 0">거리 요금은 출발지와 들르는 곳에 따라 달라요. 일정을 알려 주시면 바로 안내해 드려요.</p>
+</div></section>
+
+<section id="deco"><div class="wrap">
+  <h2>웨딩카 장식</h2>
+  <p class="lead">예식 전체 일정에는 웨딩카 장식을 함께 할 수 있어요.</p>
+  <div class="deco">
+    <div class="pic"><img src="img/deco.webp" alt="꽃과 리본으로 장식한 검정 스타리아 라운지 웨딩카" width="800" height="1000" loading="lazy"><span class="lbl">연출 장면</span></div>
+    <div class="txt">
+      <ul class="inc" style="margin-top:0">
+        <li>보닛 위 꽃 장식</li>
+        <li>사이드미러·문 손잡이 리본과 작은 꽃</li>
+        <li>검정 스타리아 라운지에 흰 꽃이 잘 어울려요</li>
+      </ul>
+      <p class="rm" style="color:var(--mute);font-size:14px;margin-top:8px">장식 모양과 꽃 색은 상담 때 말씀해 주세요.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="steps"><div class="wrap">
+  <h2>예식 전체 일정은 이렇게 가요</h2>
+  <p class="lead">하루 일정을 차 한 대가 함께해요.</p>
+  <div class="steps">
+    <div class="step"><div><b>오전, 집 앞에서 출발</b><small>약속한 시간에 집 앞으로 가요.</small></div></div>
+    <div class="step"><div><b>메이크업샵</b><small>메이크업 받으시는 동안 기다려요.</small></div></div>
+    <div class="step"><div><b>드레스샵</b><small>드레스를 입고 천천히 오르세요.</small></div></div>
+    <div class="step"><div><b>결혼식장</b><small>예식 시간에 늦지 않게 모셔요.</small></div></div>
+    <div class="step"><div><b>신혼여행 공항</b><small>예식이 끝나면 공항까지 모셔다 드려요.</small></div></div>
+  </div>
+</div></section>
+
+<section id="car"><div class="wrap">
+  <h2>타시는 차</h2>
+  <p class="lead">검정 스타리아 라운지 7인승. 기사님 빼고 최대 6명까지 타요.</p>
+  <div class="cars">
+    <div class="car"><img src="img/step.webp" alt="옆문 발판" width="700" height="933" loading="lazy"><div><b>옆문 발판</b><small>드레스 입고도 오르기 편해요</small></div></div>
+    <div class="car"><img src="img/seat.webp" alt="2열 의전석" width="700" height="700" loading="lazy"><div><b>2열 의전석</b><small>넉넉한 자리</small></div></div>
+    <div class="car"><img src="img/cabin.webp" alt="넓은 실내" width="800" height="1067" loading="lazy"><div><b>넓은 실내</b><small>드레스 입고도 넉넉해요</small></div></div>
+    <div class="car"><img src="img/drinks.webp" alt="차 안 음료" width="700" height="700" loading="lazy"><div><b>음료 준비</b><small>에비앙 물, 콜라, 커피 등</small></div></div>
+  </div>
+</div></section>
+
+<section id="review"><div class="wrap">
+  <h2>실제 웨딩 운행 후기</h2>
+  <p class="lead">블로그에 올린 실제 운행이에요. 얼굴과 번호판은 가렸어요.</p>
+  <div class="rev">
+    <img src="img/hillsky.webp" alt="힐스카이웨딩 앞에서 신부님을 기다리는 차" width="1000" height="462" loading="lazy" style="aspect-ratio:auto">
+    <div>
+      <div class="rt">마산 창원 힐스카이웨딩</div>
+      <div class="rm">2026년 12월 5일 · 신부님 웨딩카</div>
+      <p class="rm">식장 앞에서 신부님을 기다렸다가 모셨어요. 드레스 자락을 정리하며 천천히 오르셨고, 가족분들이 차 앞에서 배웅해 주셨어요.</p>
+    </div>
+  </div>
+  <div class="rev">
+    <img src="img/shoot_rev.webp" alt="웨딩 촬영 중인 신랑 신부" width="800" height="1067" loading="lazy">
+    <div>
+      <div class="rt">웨딩 촬영 차량 대절</div>
+      <div class="rm">오전 10시 30분 ~ 오후 6시 30분 · 8시간 대기</div>
+      <p class="rm">촬영 장소를 옮겨 다니는 동안 차가 함께했어요. 쉬는 시간에는 차 안에서 편하게 쉬셨어요.</p>
+      <a href="https://m.blog.naver.com/pjh0227/224439446425">후기 전체 보기 ›</a>
+    </div>
+  </div>
+  <div class="rev">
+    <img src="img/koreana.webp" alt="서울 코리아나호텔 앞" width="800" height="1067" loading="lazy">
+    <div>
+      <div class="rt">마산 중리 → 서울 코리아나호텔</div>
+      <div class="rm">결혼식 하객 5명 · 왕복</div>
+      <p class="rm">하객 다섯 분을 모시고 서울 결혼식에 다녀왔어요. 예식이 끝날 때까지 기다렸다가 마산까지 다시 모셔다 드렸어요.</p>
+      <a href="https://m.blog.naver.com/pjh0227/224452330693">후기 전체 보기 ›</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="ask"><div class="wrap">
+  <div class="frame">
+    <h2>예약 전에 알려주세요</h2>
+    <p class="lead">아래를 고르면 문자가 자동으로 써져요.</p>
+    <form id="f" onsubmit="return false">
+      <label>어떤 서비스인가요?
+        <select id="svcSel"><option>웨딩 촬영 차량 대절</option><option>드레스샵 → 결혼식장</option><option>예식 전체 일정 (집 → 메이크업 → 드레스 → 식장 → 공항)</option><option>하객 수송</option></select>
+      </label>
+      <label>날짜와 시간
+        <input id="time" placeholder="예: 3월 15일 오전 8시 출발">
+      </label>
+      <label>출발지
+        <input id="from" placeholder="예: 창원 상남동 집">
+      </label>
+      <label>들르는 곳 <small>(샵·식장·공항 이름)</small>
+        <input id="stops" placeholder="예: OO메이크업 → OO웨딩홀 → 김해공항">
+      </label>
+      <label>타시는 분
+        <select id="ppl"><option>2명</option><option>1명</option><option>3명</option><option>4명</option><option>5명</option><option>6명</option></select>
+      </label>
+      <label>짐·더 알릴 것 <small>(없으면 비워 두세요)</small>
+        <input id="etc" placeholder="예: 캐리어 2개, 드레스 1벌">
+      </label>
+      <div id="out"></div>
+      <div class="btns" style="grid-template-columns:1fr 1fr">
+        <a class="btn b-sms" id="send" href="#">문자로 보내기</a>
+        <a class="btn b-call" id="copy" href="#">내용 복사</a>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+<section id="who"><div class="wrap">
+  <h2>누가 해 드리나요</h2>
+  <div class="who"><b>상담·예약·배차</b>는 전담 예약실에서,<br><b>운행</b>은 베테랑 기사님이 맡아요.</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>자주 묻는 것</h2>
+  <details><summary>요금은 어떻게 정해져요?</summary><p>웨딩 촬영은 시간당 40,000원 + 거리 요금, 드레스샵 → 식장은 거리 요금, 예식 전체 일정은 시간당 40,000원 + 거리 요금 + 웨딩 장식이에요. 하객 수송은 일정을 알려 주시면 상담해 드려요.</p></details>
+  <details><summary>드레스를 입고 타기 편한가요?</summary><p>옆문이 넓게 열리고 실내가 높아서, 드레스를 정리하며 천천히 오르실 수 있어요.</p></details>
+  <details><summary>웨딩 촬영 내내 기다려 주나요?</summary><p>네. 촬영이 끝날 때까지 기사님이 대기해요. 8시간 촬영을 함께한 적도 있어요.</p></details>
+  <details><summary>결혼식 끝나고 공항까지 가나요?</summary><p>네. 예식 전체 일정으로 신혼여행 공항까지 모셔다 드려요.</p></details>
+  <details><summary>하객 이동도 되나요?</summary><p>네. 가족·하객분들 결혼식 왕복도 상담해 드려요.</p></details>
+  <details><summary>몇 명까지 타요?</summary><p>기사님 빼고 최대 6명까지 타요.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="frame contact">
+    <h2>예약·상담</h2>
+    <p class="lead">24시간 상담해 드려요.</p>
+    <a href="tel:01020298289">전화 <span>010-2029-8289</span></a>
+    <a href="https://pf.kakao.com/_RxhVeX/chat">카카오톡 채널 <span>상담하기</span></a>
+    <a href="https://open.kakao.com/o/sGKtGzVi">카카오톡 오픈채팅 <span>문의하기</span></a>
+  </div>
+</div></section>
+
+<footer>웨딩 전문 이동 · 웨딩 촬영 · 결혼식 · 하객 수송<br>대형택시·대형밴 · 010-2029-8289</footer>
+
+<nav class="bar">
+  <a class="c" href="tel:01020298289">전화 걸기</a>
+  <a class="s" href="#ask">문자상담</a>
+  <a class="k" href="https://pf.kakao.com/_RxhVeX/chat">카카오톡</a>
+</nav>
+
+<script>
+const $=id=>document.getElementById(id);
+function msg(){
+  const t=['[웨딩 이동 문의]',
+    '서비스: '+$('svcSel').value,
+    '날짜·시간: '+($('time').value||'(상담 때 말씀)'),
+    '출발지: '+($('from').value||'(상담 때 말씀)'),
+    '들르는 곳: '+($('stops').value||'(상담 때 말씀)'),
+    '타시는 분: '+$('ppl').value];
+  if($('etc').value) t.push('짐·기타: '+$('etc').value);
+  return t.join('\n');
+}
+function draw(){const m=msg();$('out').textContent=m;$('send').href='sms:01020298289?body='+encodeURIComponent(m);}
+$('f').addEventListener('input',draw);$('f').addEventListener('change',draw);draw();
+$('copy').addEventListener('click',e=>{e.preventDefault();navigator.clipboard.writeText(msg()).then(()=>{$('copy').textContent='복사됐어요';setTimeout(()=>$('copy').textContent='내용 복사',1500)});});
+</script>
+</body>
+</html>
