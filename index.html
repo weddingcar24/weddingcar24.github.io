@@ -181,6 +181,25 @@ select,input,textarea,#out{background:#fff;color:var(--ink)}
 <meta property="og:description" content="창원·마산·김해 웨딩촬영 차량 대절, 드레스샵에서 결혼식장 이동, 결혼식 당일 집→메이크업→드레스→식장→공항까지. 스타리아 라운지 7인승 대형택시·대형밴.">
 <meta property="og:url" content="https://weddingcar24.github.io/">
 <meta property="og:image" content="https://weddingcar24.github.io/img/hero-white.webp">
+<script>
+(() => {
+  if (location.hostname !== 'weddingcar24.github.io') return;
+  window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.clarity.ms/tag/zxh7svb3f7';
+  document.head.append(tag);
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href]');
+    if (!link) return;
+    let channel;
+    if (link.protocol === 'tel:') channel = 'phone';
+    else if (link.protocol === 'sms:' || link.id === 'send') channel = 'sms';
+    else if (link.hostname.endsWith('.kakao.com')) channel = 'kakao';
+    if (channel) window.clarity('event', 'contact_' + channel);
+  }, true);
+})();
+</script>
 </head>
 <body>
 
@@ -342,7 +361,7 @@ select,input,textarea,#out{background:#fff;color:var(--ink)}
   <div class="frame">
     <h2>예약 전에 알려주세요</h2>
     <p class="lead">아래를 고르면 문자가 자동으로 써져요.</p>
-    <form id="f" onsubmit="return false">
+    <form id="f" data-clarity-mask="true" onsubmit="return false">
       <label>어떤 서비스인가요?
         <select id="svcSel"><option>웨딩 촬영 차량 대절</option><option>드레스샵 → 결혼식장</option><option>예식 전체 일정 (집 → 메이크업 → 드레스 → 식장 → 공항)</option><option>하객 수송</option></select>
       </label>
@@ -395,7 +414,7 @@ select,input,textarea,#out{background:#fff;color:var(--ink)}
   </div>
 </div></section>
 
-<footer><img class="flogo" src="img/logo-full.png" alt="김해공항대형밴 콜센타24 로고" width="1080" height="640" loading="lazy">웨딩 전문 이동 · 웨딩 촬영 · 결혼식 · 하객 수송<br>창원 · 마산 · 김해 웨딩촬영 차량 대절<br>대형택시·대형밴 · 010-2029-8289</footer>
+<footer><img class="flogo" src="img/logo-full.png" alt="김해공항대형밴 콜센타24 로고" width="1080" height="640" loading="lazy">웨딩 전문 이동 · 웨딩 촬영 · 결혼식 · 하객 수송<br>창원 · 마산 · 김해 웨딩촬영 차량 대절<br>대형택시·대형밴 · 010-2029-8289<br>더 나은 안내를 위해 방문 분석 도구(Microsoft Clarity)를 사용해요. 화면에서 움직인 모습이 기록되며, 적는 칸의 내용은 가려져요.</footer>
 
 <nav class="bar">
   <a class="c" href="tel:01020298289">전화 걸기</a>
@@ -415,7 +434,8 @@ function msg(){
   if($('etc').value) t.push('짐·기타: '+$('etc').value);
   return t.join('\n');
 }
-function draw(){const m=msg();$('out').textContent=m;$('send').href='sms:01020298289?body='+encodeURIComponent(m);}
+function draw(){const m=msg();$('out').textContent=m;}
+$('send').addEventListener('click',e=>{e.preventDefault();location.href='sms:01020298289?body='+encodeURIComponent(msg());});
 $('f').addEventListener('input',draw);$('f').addEventListener('change',draw);draw();
 $('copy').addEventListener('click',e=>{e.preventDefault();navigator.clipboard.writeText(msg()).then(()=>{$('copy').textContent='복사됐어요';setTimeout(()=>$('copy').textContent='내용 복사',1500)});});
 </script>
