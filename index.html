@@ -381,10 +381,11 @@ select,input,textarea,#out{background:#fff;color:var(--ink)}
         <input id="etc" placeholder="예: 캐리어 2개, 드레스 1벌">
       </label>
       <div id="out"></div>
-      <div class="btns" style="grid-template-columns:1fr 1fr">
+      <div class="btns" style="grid-template-columns:1fr">
         <a class="btn b-sms" id="send" href="#">문자로 보내기</a>
-        <a class="btn b-call" id="copy" href="#">내용 복사</a>
+        <a class="btn b-call" id="copy" href="#">카톡에 붙여넣기용 복사</a>
       </div>
+      <p id="done" role="status" style="min-height:1.6em;margin:10px 0 0;text-align:center;font-weight:600"></p>
     </form>
   </div>
 </div></section>
@@ -439,7 +440,8 @@ function msg(){
 function draw(){const m=msg();$('out').textContent=m;}
 $('send').addEventListener('click',e=>{e.preventDefault();location.href='sms:01020298289?body='+encodeURIComponent(msg());});
 $('f').addEventListener('input',draw);$('f').addEventListener('change',draw);draw();
-$('copy').addEventListener('click',e=>{e.preventDefault();navigator.clipboard.writeText(msg()).then(()=>{$('copy').textContent='복사됐어요';setTimeout(()=>$('copy').textContent='내용 복사',1500)});});
+$('copy').addEventListener('click',e=>{e.preventDefault();const say=t=>$('done').textContent=t;const bad=()=>say('복사가 안 됐어요. 위 글을 길게 눌러 복사해 주세요.');try{navigator.clipboard.writeText(msg()).then(()=>say('복사됐어요. 카톡 창에 붙여넣어 주세요.'),bad)}catch{bad()}});
+$('f').addEventListener('input',()=>$('done').textContent='');
 </script>
 </body>
 </html>
